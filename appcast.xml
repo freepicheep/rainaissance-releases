@@ -3,25 +3,29 @@
     <channel>
         <title>Rainaissance</title>
         <item>
-            <title>4.0.0</title>
-            <pubDate>Thu, 16 Jul 2026 12:40:09 -0400</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>4.0.0</sparkle:shortVersionString>
+            <title>4.1.0</title>
+            <pubDate>Mon, 30 Nov 2026 10:31:24 -0500</pubDate>
+            <sparkle:version>158</sparkle:version>
+            <sparkle:shortVersionString>4.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h1>It's Raining Cats and Dogs</h1>
+            <description><![CDATA[<h1>Dock Splash, Weather Behind Focused Window, Choose Displays for Rainaissance, & More</h1>
 <p>
-    Sometimes people say it's raining cats and dogs outside. That could just be an American expression, I'm not sure. It
-    doesn't make sense, but now with Rainaissance's new emoji feature, you can literally rain cats and dogs on your
-    Mac.😺🐶
+    Raindrops can now optionally splash on your dock! This does require "Device Control and Data Access" (prev.
+    Accessibility) permissions to determine the dock size and location. You do not need to grant this for Rainaissance
+    to work: only if you use the dock splash.
     <br><br>
-    This update included a bit of rework to the menu bar view as well to accommodate the new emoji mode. I think it
-    looks better than ever and has a good glassy feel on macOS 26+.
+    There is now another window level option to show rain behind your currently focused window. This lets you enjoy rain
+    without it obscuring your current app, while adding another level of focus by covering up apps that aren't focused.
+    Thanks to a redditor for this idea!
     <br><br>
-    I received some feedback on licensing issues that this update also resolves. As always, please contact me at
-    hey@rainaissance.app if you have any issues with Rainaissance. Thanks for being amazing customers and enjoy the
-    incredible atmosphere Rainaissance brings to your daily Mac life.
+    Rainaissance now has the ability to select which displays you want the weather effects displayed on. This is great
+    for all you multi-monitor folks who may want some of your screens to have rain/snow but not the others.
+    <br><br>
+    There is a new setting to hide weather effects in screenshots since that is not always desirable.
+    <br><br>
+    Settings now has a search bar and I think it works a bit better than Apple's setting search.😄
 </p>]]></description>
-            <enclosure url="https://github.com/freepicheep/rainaissance-releases/releases/download/v4.0.0/Rainaissance.4.0.0.dmg" length="6179211" type="application/octet-stream" sparkle:edSignature="ACzfniXIo5/jHuBX/L7ooQf7UHFJT0HqYWwmMtxaDg34Z2RBFE9KWgvDI4rRXWa+fRLqe5/t1Kysg+kMOfmUAw=="/>
+            <enclosure url="https://github.com/freepicheep/rainaissance-releases/releases/download/v4.1.0/Rainaissance.4.1.0.dmg" length="6630112" type="application/octet-stream" sparkle:edSignature="MsiZRGieh1jnHILnYimFwcmerx4XL9mNxOAx0Pl/F7I1bBtqJW1PEBl0MLW+vZZTG3P/gmcMiSyO1Lic+SuUDg=="/>
         </item>
     </channel>
 </rss>
